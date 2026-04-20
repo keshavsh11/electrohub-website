@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Getting Started with Arduino Microcontrollers - ElectroHub</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-N11WQ1MR9Y"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-N11WQ1MR9Y');
+    </script>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX');
+    </script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">ElectroHub</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../blog.html" class="active">Blog</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="post-page">
+        <div class="container">
+            <article class="post-article">
+                <h1>Getting Started with Arduino Microcontrollers</h1>
+                <p class="article-meta">Published on March 15, 2026 | Reading time: 8 minutes | Category: Arduino</p>
+
+                <div class="article-content">
+                    <h2>Introduction</h2>
+                    <p>Arduino is an open-source electronics platform based on easy-to-use hardware and software. It's designed for anyone making interactive projects. Whether you're a complete beginner or an experienced programmer, Arduino makes it easy to create digital projects and IoT solutions.</p>
+
+                    <h2>What is Arduino?</h2>
+                    <p>Arduino consists of a programmable circuit board (microcontroller) and a piece of software, or IDE (Integrated Development Environment) that runs on your computer. Arduino uses its own programming language, which is similar to C++, making it accessible to beginners while powerful enough for advanced users.</p>
+
+                    <h2>Arduino Board Components</h2>
+                    <h3>Key Components:</h3>
+                    <ul>
+                        <li><strong>Microcontroller:</strong> The brain of the board (usually Atmega328 for Arduino Uno)</li>
+                        <li><strong>USB Port:</strong> For programming and power supply</li>
+                        <li><strong>GPIO Pins:</strong> Digital and analog pins for connecting sensors and devices</li>
+                        <li><strong>Reset Button:</strong> To restart the board</li>
+                        <li><strong>Power Jack:</strong> Alternative power supply connection</li>
+                        <li><strong>LED Indicators:</strong> Power and communication status lights</li>
+                    </ul>
+
+                    <h2>Getting Started - Setup Guide</h2>
+                    <h3>Step 1: Download Arduino IDE</h3>
+                    <p>Visit <code>arduino.cc</code> and download the Arduino IDE for your operating system (Windows, Mac, or Linux). The IDE is free and open-source.</p>
+
+                    <h3>Step 2: Install Arduino IDE</h3>
+                    <p>Follow the installation wizard and complete the setup process. Once installed, launch the IDE.</p>
+
+                    <h3>Step 3: Connect Your Board</h3>
+                    <p>Connect your Arduino board to your computer using a USB cable. The board should power up automatically (you'll see the power LED light up).</p>
+
+                    <h3>Step 4: Select Your Board and Port</h3>
+                    <p>In the IDE, go to Tools → Board and select your Arduino model (e.g., Arduino Uno). Then go to Tools → Port and select the COM port your board is connected to.</p>
+
+                    <h2>Your First Program: Blink LED</h2>
+                    <p>Let's create a simple program that blinks the built-in LED on your Arduino board.</p>
+
+                    <div class="code-block">
+<code>void setup() {
+  pinMode(13, OUTPUT);  // Set pin 13 as output
+}
+
+void loop() {
+  digitalWrite(13, HIGH);  // Turn LED on
+  delay(1000);             // Wait 1 second
+  digitalWrite(13, LOW);   // Turn LED off
+  delay(1000);             // Wait 1 second
+}</code>
+                    </div>
+
+                    <h3>Understanding the Code:</h3>
+                    <ul>
+                        <li><code>setup()</code> - Runs once when the board starts</li>
+                        <li><code>pinMode()</code> - Configures a pin as input or output</li>
+                        <li><code>loop()</code> - Repeats continuously</li>
+                        <li><code>digitalWrite()</code> - Sets a pin HIGH (5V) or LOW (0V)</li>
+                        <li><code>delay()</code> - Pauses execution (in milliseconds)</li>
+                    </ul>
+
+                    <h2>Popular Arduino Projects</h2>
+                    <ul>
+                        <li><strong>Temperature Monitoring:</strong> Measure temperature with sensors and display on LCD</li>
+                        <li><strong>Light-Sensitive Display:</strong> Control brightness based on ambient light</li>
+                        <li><strong>Automatic Door Lock:</strong> Use servo motors controlled by RFID readers</li>
+                        <li><strong>Weather Station:</strong> Collect data from multiple sensors</li>
+                        <li><strong>Home Automation:</strong> Control lights, fans, and appliances remotely</li>
+                    </ul>
+
+                    <h2>Resources for Learning</h2>
+                    <ul>
+                        <li><strong>Official Arduino Website:</strong> arduino.cc - Official tutorials and documentation</li>
+                        <li><strong>Arduino Project Hub:</strong> create.arduino.cc/projecthub - Hundreds of guided projects</li>
+                        <li><strong>Community Forums:</strong> forum.arduino.cc - Active community support</li>
+                        <li><strong>YouTube Channels:</strong> Many channels dedicated to Arduino tutorials</li>
+                    </ul>
+
+                    <h2>Conclusion</h2>
+                    <p>Arduino opens up a world of possibilities for electronics enthusiasts. With its simple programming language and vast community support, you can start building amazing projects in just a few minutes. Don't be afraid to experiment and make mistakes – that's how you learn!</p>
+
+                    <p>The journey of electronics innovation starts with a single line of code. Happy tinkering!</p>
+
+                    <a href="../blog.html" class="back-to-blog">← Back to All Articles</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 ElectroHub. All rights reserved.</p>
+            <p>Sharing knowledge about Electronics and Technology</p>
+        </div>
+    </footer>
+</body>
+</html>

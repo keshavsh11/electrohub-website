@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Circuit Design Principles - ElectroHub</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-N11WQ1MR9Y"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-N11WQ1MR9Y');
+    </script>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX');
+    </script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">ElectroHub</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../blog.html" class="active">Blog</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="post-page">
+        <div class="container">
+            <article class="post-article">
+                <h1>Basic Circuit Design Principles</h1>
+                <p class="article-meta">Published on February 28, 2026 | Reading time: 9 minutes | Category: Circuits</p>
+
+                <div class="article-content">
+                    <h2>Introduction</h2>
+                    <p>Understanding circuit design principles is fundamental to electronics. Whether you're building a simple LED circuit or a complex embedded system, the laws of physics that govern circuits remain constant. This article covers the essential principles every electronics enthusiast should know.</p>
+
+                    <h2>Ohm's Law</h2>
+                    <p>Ohm's Law is the foundation of circuit analysis. It describes the relationship between voltage, current, and resistance.</p>
+
+                    <div class="code-block">
+<code>V = I × R
+
+Where:
+V = Voltage (in Volts)
+I = Current (in Amperes)
+R = Resistance (in Ohms)</code>
+                    </div>
+
+                    <h3>Practical Applications:</h3>
+                    <ul>
+                        <li>Calculate required resistor values for LED circuits</li>
+                        <li>Determine current draw for power supply sizing</li>
+                        <li>Analyze voltage drops across circuit components</li>
+                    </ul>
+
+                    <h2>Kirchhoff's Laws</h2>
+
+                    <h3>Kirchhoff's Voltage Law (KVL)</h3>
+                    <p>The sum of voltages around any closed loop in a circuit equals zero. This means the total voltage supplied must equal the sum of voltage drops.</p>
+
+                    <h3>Kirchhoff's Current Law (KCL)</h3>
+                    <p>The sum of currents entering a node equals the sum of currents leaving the node. Current is conserved at all points in a circuit.</p>
+
+                    <h2>Series vs. Parallel Circuits</h2>
+
+                    <h3>Series Circuits</h3>
+                    <p>Components are connected end-to-end in a single path:</p>
+                    <ul>
+                        <li>Current is the same through all components</li>
+                        <li>Total resistance is the sum of individual resistances</li>
+                        <li>Voltage is divided among components proportional to their resistance</li>
+                        <li>If one component fails, the entire circuit stops working</li>
+                    </ul>
+
+                    <div class="code-block">
+<code>Total Resistance (Series):
+R_total = R1 + R2 + R3 + ...</code>
+                    </div>
+
+                    <h3>Parallel Circuits</h3>
+                    <p>Components are connected across the same two points:</p>
+                    <ul>
+                        <li>Voltage is the same across all branches</li>
+                        <li>Current is divided among branches</li>
+                        <li>Total resistance is less than the smallest individual resistance</li>
+                        <li>If one component fails, others continue working</li>
+                    </ul>
+
+                    <div class="code-block">
+<code>Total Resistance (Parallel):
+1/R_total = 1/R1 + 1/R2 + 1/R3 + ...</code>
+                    </div>
+
+                    <h2>Power Dissipation</h2>
+                    <p>Understanding power is crucial for preventing component damage and calculating heat generation.</p>
+
+                    <div class="code-block">
+<code>Power (P) = V × I = I² × R = V² / R
+
+Where:
+P = Power (in Watts)</code>
+                    </div>
+
+                    <h3>Practical Implications:</h3>
+                    <ul>
+                        <li>Resistors with high power dissipation need heat sinks</li>
+                        <li>Component power ratings must not be exceeded</li>
+                        <li>Proper power supply sizing prevents burnout</li>
+                    </ul>
+
+                    <h2>Breadboard Basics</h2>
+
+                    <p>A breadboard is an essential tool for prototyping circuits without soldering.</p>
+
+                    <h3>Key Features:</h3>
+                    <ul>
+                        <li><strong>Rows:</strong> Horizontal lines are electrically connected</li>
+                        <li><strong>Power Rails:</strong> Typically the outer columns marked with + and - for power distribution</li>
+                        <li><strong>No Soldering:</strong> Components are inserted and removed easily</li>
+                        <li><strong>Spring Contacts:</strong> Hold component leads in place</li>
+                    </ul>
+
+                    <h3>Best Practices:</h3>
+                    <ul>
+                        <li>Use colored wires for power (red) and ground (black)</li>
+                        <li>Organize components logically</li>
+                        <li>Keep wires short to reduce noise</li>
+                        <li>Double-check connections before applying power</li>
+                    </ul>
+
+                    <h2>Component Selection</h2>
+
+                    <h3>Resistors</h3>
+                    <ul>
+                        <li><strong>Standard Values:</strong> Follow E12 or E24 standard series</li>
+                        <li><strong>Tolerance:</strong> Usually 5% or 10% for hobby projects</li>
+                        <li><strong>Power Rating:</strong> 1/4W is sufficient for most projects</li>
+                    </ul>
+
+                    <h3>Capacitors</h3>
+                    <ul>
+                        <li><strong>Electrolytic:</strong> Polarized, high capacitance, used for filtering</li>
+                        <li><strong>Ceramic:</strong> Non-polarized, smaller values, used for decoupling</li>
+                        <li><strong>Always check polarity</strong> when using electrolytic capacitors</li>
+                    </ul>
+
+                    <h3>Diodes</h3>
+                    <ul>
+                        <li><strong>Standard Diode:</strong> Prevents reverse current</li>
+                        <li><strong>LED:</strong> Emits light</li>
+                        <li><strong>Zener Diode:</strong> Voltage regulation</li>
+                        <li><strong>Always respect polarity:</strong> Anode (longer leg) to positive</li>
+                    </ul>
+
+                    <h2>Safety Considerations</h2>
+                    <ul>
+                        <li>Always disconnect power before modifying circuits</li>
+                        <li>Use current-limiting resistors for LEDs</li>
+                        <li>Never exceed component voltage ratings</li>
+                        <li>Use appropriate wire gauges for current levels</li>
+                        <li>Add fuses or current limiters to protect against shorts</li>
+                        <li>Be cautious with high voltages (>30V)</li>
+                    </ul>
+
+                    <h2>Troubleshooting Tips</h2>
+                    <ul>
+                        <li><strong>Check Power First:</strong> Verify voltage at key points</li>
+                        <li><strong>Visual Inspection:</strong> Look for burned components or loose connections</li>
+                        <li><strong>Measure Voltages:</strong> Use a multimeter to check voltages at different nodes</li>
+                        <li><strong>Trace the Signal:</strong> Follow the signal through the circuit with a multimeter</li>
+                        <li><strong>Component Testing:</strong> Test components in isolation if possible</li>
+                    </ul>
+
+                    <h2>Conclusion</h2>
+                    <p>Mastering these basic circuit design principles will enable you to build reliable and safe electronic systems. Start with simple projects and gradually increase complexity as you gain confidence. Remember, every expert was once a beginner!</p>
+
+                    <a href="../blog.html" class="back-to-blog">← Back to All Articles</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 ElectroHub. All rights reserved.</p>
+            <p>Sharing knowledge about Electronics and Technology</p>
+        </div>
+    </footer>
+</body>
+</html>

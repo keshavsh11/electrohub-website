@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raspberry Pi: From Basics to Advanced Projects - ElectroHub</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-N11WQ1MR9Y"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-N11WQ1MR9Y');
+    </script>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX');
+    </script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">ElectroHub</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../blog.html" class="active">Blog</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="post-page">
+        <div class="container">
+            <article class="post-article">
+                <h1>Raspberry Pi: From Basics to Advanced Projects</h1>
+                <p class="article-meta">Published on February 20, 2026 | Reading time: 12 minutes | Category: Raspberry Pi</p>
+
+                <div class="article-content">
+                    <h2>Introduction to Raspberry Pi</h2>
+                    <p>The Raspberry Pi is a low-cost, high-performance single-board computer (SBC) that has revolutionized the world of hobbyist computing and embedded systems. First released in 2012, it has become the foundation for countless IoT projects, home automation systems, and educational initiatives worldwide.</p>
+
+                    <h2>Raspberry Pi Models Overview</h2>
+
+                    <h3>Raspberry Pi 4 Model B</h3>
+                    <ul>
+                        <li>1.5 GHz Quad-core ARM Cortex-A72 processor</li>
+                        <li>2GB, 4GB, or 8GB RAM options</li>
+                        <li>USB 3.0 ports for faster data transfer</li>
+                        <li>Dual HDMI outputs supporting 4K resolution</li>
+                        <li>Gigabit Ethernet for faster network connectivity</li>
+                        <li>Best for desktop use and demanding projects</li>
+                    </ul>
+
+                    <h3>Raspberry Pi Zero W</h3>
+                    <ul>
+                        <li>1 GHz Single-core ARM processor</li>
+                        <li>512MB RAM</li>
+                        <li>Built-in WiFi and Bluetooth</li>
+                        <li>Ultra-compact size (65mm × 30mm)</li>
+                        <li>Lower power consumption</li>
+                        <li>Perfect for embedded projects and IoT</li>
+                    </ul>
+
+                    <h3>Raspberry Pi 3 Model B+</h3>
+                    <ul>
+                        <li>1.4 GHz Quad-core processor</li>
+                        <li>1GB RAM</li>
+                        <li>Built-in WiFi and Bluetooth</li>
+                        <li>Affordable and widely available</li>
+                        <li>Good middle-ground option</li>
+                    </ul>
+
+                    <h2>Getting Started with Raspberry Pi</h2>
+
+                    <h3>What You'll Need:</h3>
+                    <ul>
+                        <li>Raspberry Pi board of your choice</li>
+                        <li>MicroSD card (16GB or larger recommended)</li>
+                        <li>Micro USB power adapter (5V/2A minimum)</li>
+                        <li>HDMI cable (or USB-C for Pi 4)</li>
+                        <li>Monitor and keyboard/mouse</li>
+                        <li>Optional: Case and cooling fan</li>
+                    </ul>
+
+                    <h3>Installing the Operating System</h3>
+                    <p>The Raspberry Pi Foundation provides the Raspberry Pi Imager tool, which makes installing the operating system simple:</p>
+                    <ol>
+                        <li>Download Raspberry Pi Imager from raspberrypi.org</li>
+                        <li>Insert microSD card into your computer</li>
+                        <li>Run the Imager and select your OS (Raspbian recommended)</li>
+                        <li>Select your Raspberry Pi model and microSD card</li>
+                        <li>Write the image and wait for completion</li>
+                        <li>Insert the card into your Raspberry Pi and power it on</li>
+                    </ol>
+
+                    <h2>Understanding GPIO (General Purpose Input/Output)</h2>
+
+                    <p>The GPIO pins are where the real power of Raspberry Pi lies. They allow you to interface with external electronics.</p>
+
+                    <h3>Pin Types:</h3>
+                    <ul>
+                        <li><strong>3.3V Power:</strong> For powering external components (limited current)</li>
+                        <li><strong>5V Power:</strong> For powering external components (limited current)</li>
+                        <li><strong>Ground (GND):</strong> Reference point for all circuits</li>
+                        <li><strong>GPIO Pins:</strong> Digital input/output pins (3.3V logic)</li>
+                        <li><strong>SPI:</strong> Serial Peripheral Interface for fast communication</li>
+                        <li><strong>I2C:</strong> Two-wire interface for sensor communication</li>
+                        <li><strong>UART:</strong> Serial communication for debugging</li>
+                    </ul>
+
+                    <h3>Important Note:</h3>
+                    <p>Raspberry Pi uses 3.3V logic levels. Connecting 5V directly to GPIO pins can damage the board. Always use level shifters or voltage dividers when working with 5V devices.</p>
+
+                    <h2>Programming the Raspberry Pi</h2>
+
+                    <h3>Python (Recommended for Beginners)</h3>
+                    <p>Python comes pre-installed on Raspbian. The RPi.GPIO and GPIO Zero libraries make GPIO programming simple:</p>
+
+                    <div class="code-block">
+<code">import RPi.GPIO as GPIO
+import time
+
+GPIO.setmode(GPIO.BCM)
+GPIO.setup(17, GPIO.OUT)
+
+for i in range(10):
+    GPIO.output(17, GPIO.HIGH)
+    time.sleep(1)
+    GPIO.output(17, GPIO.LOW)
+    time.sleep(1)
+
+GPIO.cleanup()</code>
+                    </div>
+
+                    <h3>Other Languages:</h3>
+                    <ul>
+                        <li><strong>C/C++:</strong> For performance-critical applications</li>
+                        <li><strong>Java:</strong> Available through various libraries</li>
+                        <li><strong>Node.js:</strong> For web-based applications</li>
+                    </ul>
+
+                    <h2>Popular Raspberry Pi Projects</h2>
+
+                    <h3>1. Home Automation Server</h3>
+                    <p>Control lights, temperature, and appliances remotely. Use Home Assistant or OpenHAB for a complete solution. Monitor and control your home from anywhere in the world.</p>
+
+                    <h3>2. Media Center</h3>
+                    <p>Turn your Pi into a Kodi media center. Stream movies, music, and photos to your TV. Automate media organization and playback.</p>
+
+                    <h3>3. Weather Station</h3>
+                    <p>Collect temperature, humidity, and pressure data. Display on LCD screens or upload to weather networks. Create historical data logs for analysis.</p>
+
+                    <h3>4. Security Camera System</h3>
+                    <p>Set up IP cameras with motion detection and cloud storage. Create alerts and notifications when motion is detected.</p>
+
+                    <h3>5. Personal Web Server</h3>
+                    <p>Host a personal blog, portfolio, or documentation. Run lightweight web applications. Learn about web server management.</p>
+
+                    <h3>6. Robotics Platform</h3>
+                    <p>Build mobile robots with motor control. Add sensors for navigation and obstacle avoidance. Implement AI for autonomous behavior.</p>
+
+                    <h3>7. Retro Gaming Console</h3>
+                    <p>Use RetroPie to run classic games. Connect game controllers and USB peripherals. Create a nostalgic gaming experience.</p>
+
+                    <h2>Performance Optimization</h2>
+
+                    <h3>Tips for Better Performance:</h3>
+                    <ul>
+                        <li>Use a Class 10 microSD card for faster boot and load times</li>
+                        <li>Enable GPU memory split wisely based on your application</li>
+                        <li>Use SSH for headless operation to save resources</li>
+                        <li>Close unused applications and services</li>
+                        <li>Consider using a heatsink or active cooling for intensive tasks</li>
+                        <li>Overclock carefully if additional performance is needed</li>
+                    </ul>
+
+                    <h2>Networking and Connectivity</h2>
+
+                    <h3>WiFi Setup</h3>
+                    <p>Most modern Raspberry Pi models have built-in WiFi. Configure it through the desktop GUI or command line for headless setup.</p>
+
+                    <h3>SSH Access</h3>
+                    <p>Enable SSH to access your Pi remotely without a monitor. This is essential for headless operation.</p>
+
+                    <h3>Port Forwarding</h3>
+                    <p>Forward ports on your router to access services running on your Pi from the internet (use with caution for security).</p>
+
+                    <h2>Security Best Practices</h2>
+                    <ul>
+                        <li>Change the default password immediately</li>
+                        <li>Keep the system updated with <code>sudo apt update && sudo apt upgrade</code></li>
+                        <li>Use SSH keys instead of passwords for remote access</li>
+                        <li>Enable a firewall with UFW</li>
+                        <li>Disable unnecessary services</li>
+                        <li>Use VPN for remote access</li>
+                    </ul>
+
+                    <h2>Troubleshooting Common Issues</h2>
+                    <ul>
+                        <li><strong>Won't Boot:</strong> Check power supply, try a different microSD card</li>
+                        <li><strong>Slow Performance:</strong> Check CPU temperature, use a faster microSD card</li>
+                        <li><strong>GPIO Not Working:</strong> Verify pin numbering and ensure pins are not reserved</li>
+                        <li><strong>Network Issues:</strong> Check WiFi settings, restart networking service</li>
+                    </ul>
+
+                    <h2>Conclusion</h2>
+                    <p>The Raspberry Pi is an incredibly versatile platform that opens doors to countless possibilities. Whether you're building a simple LED blinker or a complex IoT system, the Raspberry Pi provides the perfect foundation. Start with basic projects and gradually expand your skills and ambitions.</p>
+
+                    <a href="../blog.html" class="back-to-blog">← Back to All Articles</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 ElectroHub. All rights reserved.</p>
+            <p>Sharing knowledge about Electronics and Technology</p>
+        </div>
+    </footer>
+</body>
+</html>
